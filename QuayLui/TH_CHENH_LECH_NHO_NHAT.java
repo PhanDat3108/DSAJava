@@ -1,82 +1,50 @@
 // CHÊNH LỆCH NHỎ NHẤT
 // Nguồn tham khảo:
 // https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/CH%C3%8ANH%20L%E1%BB%86CH%20NH%E1%BB%8E%20NH%E1%BA%A4T.cpp
-import java.io.*;
-import java.util.*;
+
+import java.util.Scanner;
 
 public class TH_CHENH_LECH_NHO_NHAT {
-    static final FastScanner in = new FastScanner();
-    static final PrintWriter out =
-            new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)));
+    public static String[] values;
+    public static long best;
 
-    public static void main(String[] args) throws Exception {
-        solve();
-        out.flush();
-    }
-
-    static void solve() throws Exception {
-        int n = in.nextInt(), k = in.nextInt();
-        values = new String[n];
-        for (int i = 0; i < n; i++) values[i] = in.next();
+    public static void xuLy(Scanner sc) {
+        int N = sc.nextInt(), K = sc.nextInt();
+        values = new String[N];
+        for (int i = 0; i < N; i++) {
+            values[i] = sc.next();
+        }
         best = Long.MAX_VALUE;
-        search(new int[k], new boolean[k], 0);
-        out.print(best);
+        backtrack(new int[K], new boolean[K], 0);
+        System.out.print(best);
     }
 
-    static String[] values;
-    static long best;
-
-    static void search(int[] order, boolean[] used, int p) {
-        if (p == order.length) {
+    public static void backtrack(int[] order, boolean[] used, int index) {
+        if (index == order.length) {
             long low = Long.MAX_VALUE, high = Long.MIN_VALUE;
             for (String s : values) {
                 long value = 0;
-                for (int i : order) value = value * 10 + s.charAt(i) - '0';
+                for (int i : order) {
+                    value = value * 10 + s.charAt(i) - '0';
+                }
                 low = Math.min(low, value);
                 high = Math.max(high, value);
             }
             best = Math.min(best, high - low);
             return;
         }
-        for (int i = 0; i < order.length; i++)
+        for (int i = 0; i < order.length; i++) {
             if (!used[i]) {
                 used[i] = true;
-                order[p] = i;
-                search(order, used, p + 1);
+                order[index] = i;
+                backtrack(order, used, index + 1);
                 used[i] = false;
             }
+        }
     }
 
-    // Đọc token hoặc dòng; không cần thư viện bên ngoài.
-    static final class FastScanner {
-        private final BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-        private StringTokenizer tokens;
-
-        String next() throws IOException {
-            while (tokens == null || !tokens.hasMoreTokens()) {
-                String line = reader.readLine();
-                if (line == null) return null;
-                tokens = new StringTokenizer(line);
-            }
-            return tokens.nextToken();
-        }
-
-        int nextInt() throws IOException {
-            return Integer.parseInt(next());
-        }
-
-        long nextLong() throws IOException {
-            return Long.parseLong(next());
-        }
-
-        String nextLine() throws IOException {
-            if (tokens != null && tokens.hasMoreTokens()) {
-                StringBuilder line = new StringBuilder(tokens.nextToken());
-                while (tokens.hasMoreTokens()) line.append(' ').append(tokens.nextToken());
-                return line.toString();
-            }
-            tokens = null;
-            return reader.readLine();
-        }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        xuLy(sc);
     }
 }

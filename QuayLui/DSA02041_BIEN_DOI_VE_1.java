@@ -2,69 +2,43 @@
 // Nguồn tham khảo:
 // https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02041%20-%20BI%E1%BA%BEN%20%C4%90%E1%BB%94I%20V%E1%BB%80%201.cpp
 // Bài thuộc dãy mã DSA02; dùng đệ quy có nhớ thay cho BFS lặp trạng thái.
-import java.io.*;
-import java.util.*;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Scanner;
 
 public class DSA02041_BIEN_DOI_VE_1 {
-    static final FastScanner in = new FastScanner();
-    static final PrintWriter out =
-            new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)));
+    public static Map<Integer, Integer> memo = new HashMap<>();
 
-    public static void main(String[] args) throws Exception {
-        int cases = in.nextInt();
-        while (cases-- > 0) {
-            solve();
-            out.println();
+    public static void xuLy(Scanner sc) {
+        System.out.print(demBuoc(sc.nextInt()));
+    }
+
+    public static int demBuoc(int N) {
+        if (N <= 1) {
+            return 0;
         }
-        out.flush();
-    }
-
-    static void solve() throws Exception {
-        out.print(steps(in.nextInt()));
-    }
-
-    static Map<Integer, Integer> memo = new HashMap<>();
-
-    static int steps(int n) {
-        if (n <= 1) return 0;
-        if (memo.containsKey(n)) return memo.get(n);
-        int answer = n - 1;
-        if (n >= 2) answer = Math.min(answer, n % 2 + 1 + steps(n / 2));
-        if (n >= 3) answer = Math.min(answer, n % 3 + 1 + steps(n / 3));
-        memo.put(n, answer);
+        if (memo.containsKey(N)) {
+            return memo.get(N);
+        }
+        int answer = N - 1;
+        if (N >= 2) {
+            answer = Math.min(answer, N % 2 + 1 + demBuoc(N / 2));
+        }
+        if (N >= 3) {
+            answer = Math.min(answer, N % 3 + 1 + demBuoc(N / 3));
+        }
+        memo.put(N, answer);
         return answer;
     }
 
-    // Đọc token hoặc dòng; không cần thư viện bên ngoài.
-    static final class FastScanner {
-        private final BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-        private StringTokenizer tokens;
-
-        String next() throws IOException {
-            while (tokens == null || !tokens.hasMoreTokens()) {
-                String line = reader.readLine();
-                if (line == null) return null;
-                tokens = new StringTokenizer(line);
-            }
-            return tokens.nextToken();
-        }
-
-        int nextInt() throws IOException {
-            return Integer.parseInt(next());
-        }
-
-        long nextLong() throws IOException {
-            return Long.parseLong(next());
-        }
-
-        String nextLine() throws IOException {
-            if (tokens != null && tokens.hasMoreTokens()) {
-                StringBuilder line = new StringBuilder(tokens.nextToken());
-                while (tokens.hasMoreTokens()) line.append(' ').append(tokens.nextToken());
-                return line.toString();
-            }
-            tokens = null;
-            return reader.readLine();
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T > 0) {
+            T--;
+            xuLy(sc);
+            System.out.println();
         }
     }
 }

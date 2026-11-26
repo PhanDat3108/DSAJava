@@ -2,76 +2,50 @@
 // Nguồn tham khảo:
 // https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/D%C3%83Y%20CON%20T%C4%82NG%20D%E1%BA%A6N.cpp
 // Dãy tăng được hiểu là tăng chặt; sắp kết quả theo thứ tự từ điển của chuỗi.
-import java.io.*;
-import java.util.*;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import java.util.Scanner;
+import java.util.StringJoiner;
 
 public class TH_DAY_CON_TANG_DAN {
-    static final FastScanner in = new FastScanner();
-    static final PrintWriter out =
-            new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)));
+    public static int[] arr;
+    public static List<String> results = new ArrayList<>();
 
-    public static void main(String[] args) throws Exception {
-        solve();
-        out.flush();
-    }
-
-    static void solve() throws Exception {
-        int n = in.nextInt();
-        a = new int[n];
+    public static void xuLy(Scanner sc) {
+        int N = sc.nextInt();
+        arr = new int[N];
         results.clear();
-        for (int i = 0; i < n; i++) a[i] = in.nextInt();
-        search(0, new ArrayList<>());
+        for (int i = 0; i < N; i++) {
+            arr[i] = sc.nextInt();
+        }
+        backtrack(0, new ArrayList<>());
         Collections.sort(results);
-        for (String s : results) out.println(s);
+        for (String s : results) {
+            System.out.println(s);
+        }
     }
 
-    static int[] a;
-    static List<String> results = new ArrayList<>();
-
-    static void search(int start, List<Integer> path) {
+    public static void backtrack(int start, List<Integer> path) {
         if (path.size() >= 2) {
             StringJoiner s = new StringJoiner(" ");
-            for (int v : path) s.add("" + v);
+            for (int v : path) {
+                s.add("" + v);
+            }
             results.add(s.toString());
         }
-        for (int i = start; i < a.length; i++)
-            if (path.isEmpty() || a[i] > path.get(path.size() - 1)) {
-                path.add(a[i]);
-                search(i + 1, path);
+        for (int i = start; i < arr.length; i++) {
+            if (path.isEmpty() || arr[i] > path.get(path.size() - 1)) {
+                path.add(arr[i]);
+                backtrack(i + 1, path);
                 path.remove(path.size() - 1);
             }
+        }
     }
 
-    // Đọc token hoặc dòng; không cần thư viện bên ngoài.
-    static final class FastScanner {
-        private final BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-        private StringTokenizer tokens;
-
-        String next() throws IOException {
-            while (tokens == null || !tokens.hasMoreTokens()) {
-                String line = reader.readLine();
-                if (line == null) return null;
-                tokens = new StringTokenizer(line);
-            }
-            return tokens.nextToken();
-        }
-
-        int nextInt() throws IOException {
-            return Integer.parseInt(next());
-        }
-
-        long nextLong() throws IOException {
-            return Long.parseLong(next());
-        }
-
-        String nextLine() throws IOException {
-            if (tokens != null && tokens.hasMoreTokens()) {
-                StringBuilder line = new StringBuilder(tokens.nextToken());
-                while (tokens.hasMoreTokens()) line.append(' ').append(tokens.nextToken());
-                return line.toString();
-            }
-            tokens = null;
-            return reader.readLine();
-        }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        xuLy(sc);
     }
 }

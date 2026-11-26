@@ -16,6 +16,42 @@
 - Mỗi file ghi tên bài và đường dẫn C++ gốc cố định theo commit `c7b6c744247005b98558279dd1889e4390b2188f`. Danh mục đầy đủ nằm trong README của từng thư mục và [catalog.json](catalog.json).
 - Các lời giải Java được viết lại để chạy độc lập; nguồn tham khảo C++ thuộc về tác giả kho gốc. Không gán giấy phép mới cho mã nguồn gốc.
 
+## Phong cách viết code
+
+- Dùng `Scanner sc` để nhập dữ liệu, `System.out.print` / `System.out.println` để xuất.
+- Import cụ thể từng lớp cần dùng, ví dụ `import java.util.Scanner;` hoặc `import java.util.Stack;`. `import` cho phép viết tên ngắn của lớp thư viện; không phải tải thư viện từ Internet.
+- Biến kích thước dùng `N`, `K`; mảng dùng `arr`; trạng thái đánh dấu dùng `used`; vị trí đang xét dùng `index`; biến đổi chỗ dùng `fix`.
+- Hàm sinh dùng `sinh` / `sinhToHopKeTiep` / `sinhHoanViKeTiep`; hàm quay lui chủ yếu dùng `backtrack`. Các bài cần phần xử lý riêng gọi `xuLy(sc)` từ `main`.
+- Các hàm và biến dùng chung khai báo `public static`. `main` ở cuối file; vòng lặp bộ test viết `while (T > 0)` rồi `T--`.
+- Viết đủ dấu `{}` cho các nhánh và vòng lặp. Dùng vòng lặp thông thường thay cho stream, lambda và method reference.
+- Các bài ngăn xếp dùng `Stack` hoặc mảng mô phỏng stack. Vẫn dùng `ArrayList`, `Map`, `BigInteger` ở những bài cần danh sách, bảng đếm hoặc số nguyên lớn.
+
+Ví dụ khung chương trình:
+
+```java
+import java.util.Scanner;
+
+public class Main {
+    public static void sinh(int N, int K) {
+        // Khởi tạo mảng arr, in cấu hình, rồi sinh cấu hình kế tiếp.
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T > 0) {
+            T--;
+            int N = sc.nextInt();
+            int K = sc.nextInt();
+            sinh(N, K);
+            System.out.println();
+        }
+    }
+}
+```
+
+Bản này ưu tiên cách trình bày dễ học bằng `Scanner` và xuất trực tiếp. Kết quả kiểm thử offline không khẳng định thời gian chạy trên giới hạn chấm của mọi bài.
+
 ## Chạy một bài
 
 Cần JDK và Python 3. Mã Java tương thích Java 8 trở lên; bộ kiểm thử dùng JDK 9+ với `--release 8`.

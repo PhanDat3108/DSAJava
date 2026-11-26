@@ -1,73 +1,41 @@
 // DSA02033 - SỐ XA CÁCH
 // Nguồn tham khảo:
 // https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02033%20-%20S%E1%BB%90%20XA%20C%C3%81CH.cpp
-import java.io.*;
-import java.util.*;
+
+import java.util.Scanner;
 
 public class DSA02033_SO_XA_CACH {
-    static final FastScanner in = new FastScanner();
-    static final PrintWriter out =
-            new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)));
 
-    public static void main(String[] args) throws Exception {
-        int cases = in.nextInt();
-        while (cases-- > 0) {
-            solve();
-            out.println();
-        }
-        out.flush();
+    public static void xuLy(Scanner sc) {
+        int N = sc.nextInt();
+        backtrack(new int[N], new boolean[N + 1], 0);
     }
 
-    static void solve() throws Exception {
-        int n = in.nextInt();
-        generate(new int[n], new boolean[n + 1], 0);
-    }
-
-    static void generate(int[] a, boolean[] used, int p) {
-        if (p == a.length) {
-            for (int v : a) out.print(v);
-            out.println();
+    public static void backtrack(int[] arr, boolean[] used, int index) {
+        if (index == arr.length) {
+            for (int v : arr) {
+                System.out.print(v);
+            }
+            System.out.println();
             return;
         }
-        for (int v = 1; v <= a.length; v++)
-            if (!used[v] && (p == 0 || Math.abs(v - a[p - 1]) != 1)) {
+        for (int v = 1; v <= arr.length; v++) {
+            if (!used[v] && (index == 0 || Math.abs(v - arr[index - 1]) != 1)) {
                 used[v] = true;
-                a[p] = v;
-                generate(a, used, p + 1);
+                arr[index] = v;
+                backtrack(arr, used, index + 1);
                 used[v] = false;
             }
+        }
     }
 
-    // Đọc token hoặc dòng; không cần thư viện bên ngoài.
-    static final class FastScanner {
-        private final BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-        private StringTokenizer tokens;
-
-        String next() throws IOException {
-            while (tokens == null || !tokens.hasMoreTokens()) {
-                String line = reader.readLine();
-                if (line == null) return null;
-                tokens = new StringTokenizer(line);
-            }
-            return tokens.nextToken();
-        }
-
-        int nextInt() throws IOException {
-            return Integer.parseInt(next());
-        }
-
-        long nextLong() throws IOException {
-            return Long.parseLong(next());
-        }
-
-        String nextLine() throws IOException {
-            if (tokens != null && tokens.hasMoreTokens()) {
-                StringBuilder line = new StringBuilder(tokens.nextToken());
-                while (tokens.hasMoreTokens()) line.append(' ').append(tokens.nextToken());
-                return line.toString();
-            }
-            tokens = null;
-            return reader.readLine();
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T > 0) {
+            T--;
+            xuLy(sc);
+            System.out.println();
         }
     }
 }

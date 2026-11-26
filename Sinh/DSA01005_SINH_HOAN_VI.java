@@ -1,87 +1,55 @@
 // DSA01005 - SINH HOÁN VỊ
 // Nguồn tham khảo:
 // https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01005%20-%20SINH%20HO%C3%81N%20V%E1%BB%8A.cpp
-import java.io.*;
-import java.util.*;
+
+import java.util.Scanner;
 
 public class DSA01005_SINH_HOAN_VI {
-    static final FastScanner in = new FastScanner();
-    static final PrintWriter out =
-            new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)));
-
-    public static void main(String[] args) throws Exception {
-        int cases = in.nextInt();
-        while (cases-- > 0) {
-            solve();
-            out.println();
+    public static void sinh(int N) {
+        int[] arr = new int[N];
+        for (int k = 0; k < N; k++) {
+            arr[k] = k + 1;
         }
-        out.flush();
-    }
-
-    static void solve() throws Exception {
-        int n = in.nextInt();
-        int[] a = new int[n];
-        for (int i = 0; i < n; i++) a[i] = i + 1;
-        do {
-            for (int v : a) out.print(v);
-            out.print(" ");
-        } while (nextPermutation(a));
-    }
-
-    static boolean nextPermutation(int[] a) {
-        int i = a.length - 2;
-        while (i >= 0 && a[i] >= a[i + 1]) i--;
-        if (i < 0) {
-            reverse(a, 0, a.length - 1);
-            return false;
-        }
-        int j = a.length - 1;
-        while (a[j] <= a[i]) j--;
-        int t = a[i];
-        a[i] = a[j];
-        a[j] = t;
-        reverse(a, i + 1, a.length - 1);
-        return true;
-    }
-
-    static void reverse(int[] a, int l, int r) {
-        while (l < r) {
-            int t = a[l];
-            a[l++] = a[r];
-            a[r--] = t;
-        }
-    }
-
-    // Đọc token hoặc dòng; không cần thư viện bên ngoài.
-    static final class FastScanner {
-        private final BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-        private StringTokenizer tokens;
-
-        String next() throws IOException {
-            while (tokens == null || !tokens.hasMoreTokens()) {
-                String line = reader.readLine();
-                if (line == null) return null;
-                tokens = new StringTokenizer(line);
+        while (true) {
+            for (int x : arr) {
+                System.out.print(x);
             }
-            return tokens.nextToken();
-        }
-
-        int nextInt() throws IOException {
-            return Integer.parseInt(next());
-        }
-
-        long nextLong() throws IOException {
-            return Long.parseLong(next());
-        }
-
-        String nextLine() throws IOException {
-            if (tokens != null && tokens.hasMoreTokens()) {
-                StringBuilder line = new StringBuilder(tokens.nextToken());
-                while (tokens.hasMoreTokens()) line.append(' ').append(tokens.nextToken());
-                return line.toString();
+            System.out.print(" ");
+            int index = N - 2;
+            while (index >= 0 && arr[index] > arr[index + 1]) {
+                index--;
             }
-            tokens = null;
-            return reader.readLine();
+            if (index < 0) {
+                return;
+            }
+            for (int m = N - 1; m > index; m--) {
+                if (arr[m] > arr[index]) {
+                    int fix = arr[index];
+                    arr[index] = arr[m];
+                    arr[m] = fix;
+                    break;
+                }
+            }
+            int right = N - 1;
+            int left = index + 1;
+            while (right > left) {
+                int fix2 = arr[right];
+                arr[right] = arr[left];
+                arr[left] = fix2;
+                right--;
+                left++;
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T > 0) {
+            T--;
+            int N = sc.nextInt();
+            sinh(N);
+            System.out.println();
         }
     }
 }

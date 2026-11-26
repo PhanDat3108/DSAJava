@@ -1,76 +1,44 @@
 // DSA01004 - SINH TỔ HỢP
 // Nguồn tham khảo:
 // https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01004%20-%20SINH%20T%E1%BB%94%20H%E1%BB%A2P.cpp
-import java.io.*;
-import java.util.*;
+
+import java.util.Scanner;
 
 public class DSA01004_SINH_TO_HOP {
-    static final FastScanner in = new FastScanner();
-    static final PrintWriter out =
-            new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)));
-
-    public static void main(String[] args) throws Exception {
-        int cases = in.nextInt();
-        while (cases-- > 0) {
-            solve();
-            out.println();
+    public static void sinh(int N, int K) {
+        int[] arr = new int[K];
+        for (int m = 0; m < K; m++) {
+            arr[m] = m + 1;
         }
-        out.flush();
-    }
-
-    static void solve() throws Exception {
-        int n = in.nextInt(), k = in.nextInt();
-        if (k > n) return;
-        int[] a = new int[k];
-        for (int i = 0; i < k; i++) a[i] = i + 1;
-        do {
-            for (int v : a) out.print(v);
-            out.print(" ");
-        } while (nextCombination(a, n));
-    }
-
-    static boolean nextCombination(int[] a, int n) {
-        int k = a.length, i = k - 1;
-        while (i >= 0 && a[i] == n - k + i + 1) i--;
-        if (i < 0) {
-            for (int j = 0; j < k; j++) a[j] = j + 1;
-            return false;
-        }
-        a[i]++;
-        for (int j = i + 1; j < k; j++) a[j] = a[j - 1] + 1;
-        return true;
-    }
-
-    // Đọc token hoặc dòng; không cần thư viện bên ngoài.
-    static final class FastScanner {
-        private final BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-        private StringTokenizer tokens;
-
-        String next() throws IOException {
-            while (tokens == null || !tokens.hasMoreTokens()) {
-                String line = reader.readLine();
-                if (line == null) return null;
-                tokens = new StringTokenizer(line);
+        while (true) {
+            for (int x : arr) {
+                System.out.print(x);
             }
-            return tokens.nextToken();
-        }
+            System.out.print(" ");
 
-        int nextInt() throws IOException {
-            return Integer.parseInt(next());
-        }
-
-        long nextLong() throws IOException {
-            return Long.parseLong(next());
-        }
-
-        String nextLine() throws IOException {
-            if (tokens != null && tokens.hasMoreTokens()) {
-                StringBuilder line = new StringBuilder(tokens.nextToken());
-                while (tokens.hasMoreTokens()) line.append(' ').append(tokens.nextToken());
-                return line.toString();
+            int index = K - 1;
+            while (index >= 0 && arr[index] == N - K + index + 1) {
+                index--;
             }
-            tokens = null;
-            return reader.readLine();
+            if (index < 0) {
+                return;
+            }
+            arr[index]++;
+            for (int k = index + 1; k < K; k++) {
+                arr[k] = arr[k - 1] + 1;
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T > 0) {
+            T--;
+            int N = sc.nextInt();
+            int K = sc.nextInt();
+            sinh(N, K);
+            System.out.println();
         }
     }
 }

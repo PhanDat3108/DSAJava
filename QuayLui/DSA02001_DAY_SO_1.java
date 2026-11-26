@@ -1,77 +1,50 @@
 // DSA02001 - DÃY SỐ 1
 // Nguồn tham khảo:
 // https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02001%20-%20D%C3%83Y%20S%E1%BB%90%201.cpp
-import java.io.*;
-import java.util.*;
+
+import java.util.Scanner;
 
 public class DSA02001_DAY_SO_1 {
-    static final FastScanner in = new FastScanner();
-    static final PrintWriter out =
-            new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)));
 
-    public static void main(String[] args) throws Exception {
-        int cases = in.nextInt();
-        while (cases-- > 0) {
-            solve();
-            out.println();
+    public static void xuLy(Scanner sc) {
+        int N = sc.nextInt();
+        long[] arr = new long[N];
+        for (int i = 0; i < N; i++) {
+            arr[i] = sc.nextLong();
         }
-        out.flush();
+        thuGon(arr);
     }
 
-    static void solve() throws Exception {
-        int n = in.nextInt();
-        long[] a = new long[n];
-        for (int i = 0; i < n; i++) a[i] = in.nextLong();
-        reduce(a);
-    }
-
-    static void reduce(long[] a) {
-        if (a.length == 0) return;
-        print(a);
-        long[] b = new long[a.length - 1];
-        for (int i = 0; i < b.length; i++) b[i] = a[i] + a[i + 1];
-        reduce(b);
-    }
-
-    static void print(long[] a) {
-        out.print("[");
-        for (int i = 0; i < a.length; i++) {
-            if (i > 0) out.print(" ");
-            out.print(a[i]);
+    public static void thuGon(long[] arr) {
+        if (arr.length == 0) {
+            return;
         }
-        out.print("]\n");
+        print(arr);
+        long[] temp = new long[arr.length - 1];
+        for (int i = 0; i < temp.length; i++) {
+            temp[i] = arr[i] + arr[i + 1];
+        }
+        thuGon(temp);
     }
 
-    // Đọc token hoặc dòng; không cần thư viện bên ngoài.
-    static final class FastScanner {
-        private final BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-        private StringTokenizer tokens;
-
-        String next() throws IOException {
-            while (tokens == null || !tokens.hasMoreTokens()) {
-                String line = reader.readLine();
-                if (line == null) return null;
-                tokens = new StringTokenizer(line);
+    public static void print(long[] arr) {
+        System.out.print("[");
+        for (int i = 0; i < arr.length; i++) {
+            if (i > 0) {
+                System.out.print(" ");
             }
-            return tokens.nextToken();
+            System.out.print(arr[i]);
         }
+        System.out.print("]\n");
+    }
 
-        int nextInt() throws IOException {
-            return Integer.parseInt(next());
-        }
-
-        long nextLong() throws IOException {
-            return Long.parseLong(next());
-        }
-
-        String nextLine() throws IOException {
-            if (tokens != null && tokens.hasMoreTokens()) {
-                StringBuilder line = new StringBuilder(tokens.nextToken());
-                while (tokens.hasMoreTokens()) line.append(' ').append(tokens.nextToken());
-                return line.toString();
-            }
-            tokens = null;
-            return reader.readLine();
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T > 0) {
+            T--;
+            xuLy(sc);
+            System.out.println();
         }
     }
 }
