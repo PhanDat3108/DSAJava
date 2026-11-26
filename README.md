@@ -28,8 +28,8 @@ Hoặc biên dịch/chạy trực tiếp từ thư mục gốc:
 
 ```sh
 mkdir -p .build
-javac -encoding UTF-8 -d .build Sinh/DSA01001.java
-java -cp .build DSA01001 < input.txt
+javac -encoding UTF-8 -d .build Sinh/DSA01001_XAU_NHI_PHAN_KE_TIEP.java
+java -cp .build DSA01001_XAU_NHI_PHAN_KE_TIEP < input.txt
 ```
 
 Ví dụ đầu vào:
@@ -49,7 +49,7 @@ Kết quả:
 1
 ```
 
-Mỗi bài có `main` riêng, không có `package`, không phụ thuộc file Java khác. Tên class trùng tên file. Cách đọc số bộ test `T`, đọc đến EOF hoặc chỉ đọc một bộ được giữ theo từng bài nguồn; không tự thêm `T` vào mọi bài.
+Mỗi bài có `main` riêng, không có `package`, không phụ thuộc file Java khác. Tên file theo dạng `MA_BAI_TEN_BAI_VIET_HOA_KHONG_DAU.java`, ví dụ `DSA01001_XAU_NHI_PHAN_KE_TIEP.java`. Tên class trùng tên file. Các bài thực hành không có mã chính thức dùng dạng `TH_TEN_BAI.java`; lệnh `run.py` vẫn nhận mã định danh cũ trong danh mục. Cách đọc số bộ test `T`, đọc đến EOF hoặc chỉ đọc một bộ được giữ theo từng bài nguồn; không tự thêm `T` vào mọi bài.
 
 ## Xuất để nộp bài
 

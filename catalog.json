@@ -4,902 +4,902 @@
     "title": "XÂU NHỊ PHÂN KẾ TIẾP",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01001%20-%20X%C3%82U%20NH%E1%BB%8A%20PH%C3%82N%20K%E1%BA%BE%20TI%E1%BA%BEP.cpp",
-    "path": "Sinh/DSA01001.java"
+    "path": "Sinh/DSA01001_XAU_NHI_PHAN_KE_TIEP.java"
   },
   {
     "code": "DSA01020",
     "title": "XÂU NHỊ PHÂN TRƯỚC",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01020%20-%20X%C3%82U%20NH%E1%BB%8A%20PH%C3%82N%20TR%C6%AF%E1%BB%9AC.cpp",
-    "path": "Sinh/DSA01020.java"
+    "path": "Sinh/DSA01020_XAU_NHI_PHAN_TRUOC.java"
   },
   {
     "code": "DSA01002",
     "title": "TẬP CON KẾ TIẾP",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01002%20-%20T%E1%BA%ACP%20CON%20K%E1%BA%BE%20TI%E1%BA%BEP.cpp",
-    "path": "Sinh/DSA01002.java"
+    "path": "Sinh/DSA01002_TAP_CON_KE_TIEP.java"
   },
   {
     "code": "DSA01003",
     "title": "HOÁN VỊ KẾ TIẾP",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01003%20-%20HO%C3%81N%20V%E1%BB%8A%20K%E1%BA%BE%20TI%E1%BA%BEP.cpp",
-    "path": "Sinh/DSA01003.java"
+    "path": "Sinh/DSA01003_HOAN_VI_KE_TIEP.java"
   },
   {
     "code": "DSA01004",
     "title": "SINH TỔ HỢP",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01004%20-%20SINH%20T%E1%BB%94%20H%E1%BB%A2P.cpp",
-    "path": "Sinh/DSA01004.java"
+    "path": "Sinh/DSA01004_SINH_TO_HOP.java"
   },
   {
     "code": "DSA01025",
     "title": "ĐẶT TÊN - 2",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01025%20-%20%C4%90%E1%BA%B6T%20T%C3%8AN%20-%202.cpp",
-    "path": "Sinh/DSA01025.java"
+    "path": "Sinh/DSA01025_DAT_TEN_2.java"
   },
   {
     "code": "DSA01005",
     "title": "SINH HOÁN VỊ",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01005%20-%20SINH%20HO%C3%81N%20V%E1%BB%8A.cpp",
-    "path": "Sinh/DSA01005.java"
+    "path": "Sinh/DSA01005_SINH_HOAN_VI.java"
   },
   {
     "code": "DSA01006",
     "title": "HOÁN VỊ NGƯỢC",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01006%20-%20HO%C3%81N%20V%E1%BB%8A%20NG%C6%AF%E1%BB%A2C.cpp",
-    "path": "Sinh/DSA01006.java"
+    "path": "Sinh/DSA01006_HOAN_VI_NGUOC.java"
   },
   {
     "code": "DSA01007",
     "title": "XÂU AB CÓ ĐỘ DÀI N",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01007%20-%20X%C3%82U%20AB%20C%C3%93%20%C4%90%E1%BB%98%20D%C3%80I%20N.cpp",
-    "path": "Sinh/DSA01007.java"
+    "path": "Sinh/DSA01007_XAU_AB_CO_DO_DAI_N.java"
   },
   {
     "code": "DSA01008",
     "title": "XÂU NHỊ PHÂN CÓ K BIT 1",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01008%20-%20X%C3%82U%20NH%E1%BB%8A%20PH%C3%82N%20C%C3%93%20K%20BIT%201.cpp",
-    "path": "Sinh/DSA01008.java"
+    "path": "Sinh/DSA01008_XAU_NHI_PHAN_CO_K_BIT_1.java"
   },
   {
     "code": "DSA01009",
     "title": "XÂU AB ĐẶC BIỆT",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01009%20-%20X%C3%82U%20AB%20%C4%90%E1%BA%B6C%20BI%E1%BB%86T.cpp",
-    "path": "Sinh/DSA01009.java"
+    "path": "Sinh/DSA01009_XAU_AB_DAC_BIET.java"
   },
   {
     "code": "DSA01010",
     "title": "TẬP QUÂN SỰ",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01010%20-%20T%E1%BA%ACP%20QU%C3%82N%20S%E1%BB%B0.cpp",
-    "path": "Sinh/DSA01010.java"
+    "path": "Sinh/DSA01010_TAP_QUAN_SU.java"
   },
   {
     "code": "DSA01021",
     "title": "TỔ HỢP TIẾP THEO",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01021%20-%20T%E1%BB%94%20H%E1%BB%A2P%20TI%E1%BA%BEP%20THEO.cpp",
-    "path": "Sinh/DSA01021.java"
+    "path": "Sinh/DSA01021_TO_HOP_TIEP_THEO.java"
   },
   {
     "code": "DSA01011",
     "title": "HOÁN VỊ TIẾP THEO CỦA CHUỖI SỐ",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01011%20-%20HO%C3%81N%20V%E1%BB%8A%20TI%E1%BA%BEP%20THEO%20C%E1%BB%A6A%20CHU%E1%BB%96I%20S%E1%BB%90.cpp",
-    "path": "Sinh/DSA01011.java"
+    "path": "Sinh/DSA01011_HOAN_VI_TIEP_THEO_CUA_CHUOI_SO.java"
   },
   {
     "code": "DSA01012",
     "title": "MÃ GRAY 1",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01012%20-%20M%C3%83%20GRAY%201.cpp",
-    "path": "Sinh/DSA01012.java"
+    "path": "Sinh/DSA01012_MA_GRAY_1.java"
   },
   {
     "code": "DSA01013",
     "title": "MÃ GRAY 2",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01013%20-%20M%C3%83%20GRAY%202.cpp",
-    "path": "Sinh/DSA01013.java"
+    "path": "Sinh/DSA01013_MA_GRAY_2.java"
   },
   {
     "code": "DSA01017",
     "title": "MÃ GRAY 3",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01017%20-%20M%C3%83%20GRAY%203.cpp",
-    "path": "Sinh/DSA01017.java"
+    "path": "Sinh/DSA01017_MA_GRAY_3.java"
   },
   {
     "code": "DSA01014",
     "title": "TẬP HỢP",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01014%20-%20T%E1%BA%ACP%20H%E1%BB%A2P.cpp",
-    "path": "Sinh/DSA01014.java"
+    "path": "Sinh/DSA01014_TAP_HOP.java"
   },
   {
     "code": "DSA01015",
     "title": "TÌM BỘI SỐ",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01015%20-%20T%C3%8CM%20B%E1%BB%98I%20S%E1%BB%90.cpp",
-    "path": "Sinh/DSA01015.java"
+    "path": "Sinh/DSA01015_TIM_BOI_SO.java"
   },
   {
     "code": "DSA01016",
     "title": "PHÂN TÍCH SỐ 1",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01016%20-%20PH%C3%82N%20T%C3%8DCH%20S%E1%BB%90%201.CPP",
-    "path": "Sinh/DSA01016.java"
+    "path": "Sinh/DSA01016_PHAN_TICH_SO_1.java"
   },
   {
     "code": "DSA01018",
     "title": "TẬP CON LIỀN KỀ PHÍA TRƯỚC",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01018%20-%20T%E1%BA%ACP%20CON%20LI%E1%BB%80N%20K%E1%BB%80%20PH%C3%8DA%20TR%C6%AF%E1%BB%9AC.cpp",
-    "path": "Sinh/DSA01018.java"
+    "path": "Sinh/DSA01018_TAP_CON_LIEN_KE_PHIA_TRUOC.java"
   },
   {
     "code": "DSA01019",
     "title": "HAHAHA",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01019%20-%20HAHAHA.cpp",
-    "path": "Sinh/DSA01019.java"
+    "path": "Sinh/DSA01019_HAHAHA.java"
   },
   {
     "code": "DSA01026",
     "title": "PHÁT LỘC",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01026%20-%20PH%C3%81T%20L%E1%BB%98C.cpp",
-    "path": "Sinh/DSA01026.java"
+    "path": "Sinh/DSA01026_PHAT_LOC.java"
   },
   {
     "code": "DSA01022",
     "title": "SỐ THỨ TỰ HOÁN VỊ",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01022%20-%20S%E1%BB%90%20TH%E1%BB%A8%20T%E1%BB%B0%20HO%C3%81N%20V%E1%BB%8A.cpp",
-    "path": "Sinh/DSA01022.java"
+    "path": "Sinh/DSA01022_SO_THU_TU_HOAN_VI.java"
   },
   {
     "code": "DSA01023",
     "title": "SỐ THỨ TỰ TỔ HỢP",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01023%20-%20S%E1%BB%90%20TH%E1%BB%A8%20T%E1%BB%B0%20T%E1%BB%94%20H%E1%BB%A2P.cpp",
-    "path": "Sinh/DSA01023.java"
+    "path": "Sinh/DSA01023_SO_THU_TU_TO_HOP.java"
   },
   {
     "code": "DSA01024",
     "title": "ĐẶT TÊN - 1",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01024%20-%20%C4%90%E1%BA%B6T%20T%C3%8AN%20-%201.cpp",
-    "path": "Sinh/DSA01024.java"
+    "path": "Sinh/DSA01024_DAT_TEN_1.java"
   },
   {
     "code": "DSA01027",
     "title": "HOÁN VỊ DÃY SỐ",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01027%20-%20HO%C3%81N%20V%E1%BB%8A%20D%C3%83Y%20S%E1%BB%90.cpp",
-    "path": "Sinh/DSA01027.java"
+    "path": "Sinh/DSA01027_HOAN_VI_DAY_SO.java"
   },
   {
     "code": "DSA01028",
     "title": "LIỆT KÊ TỔ HỢP",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA01028%20-%20LI%E1%BB%86T%20K%C3%8A%20T%E1%BB%94%20H%E1%BB%A2P.cpp",
-    "path": "Sinh/DSA01028.java"
+    "path": "Sinh/DSA01028_LIET_KE_TO_HOP.java"
   },
   {
     "code": "CTDL_001",
     "title": "THUẬT TOÁN SINH",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/CTDL_001%20-%20THU%E1%BA%ACT%20TO%C3%81N%20SINH.cpp",
-    "path": "Sinh/CTDL_001.java"
+    "path": "Sinh/CTDL_001_THUAT_TOAN_SINH.java"
   },
   {
     "code": "DSA02001",
     "title": "DÃY SỐ 1",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02001%20-%20D%C3%83Y%20S%E1%BB%90%201.cpp",
-    "path": "QuayLui/DSA02001.java"
+    "path": "QuayLui/DSA02001_DAY_SO_1.java"
   },
   {
     "code": "DSA02002",
     "title": "DÃY SỐ 2",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02002%20-%20D%C3%83Y%20S%E1%BB%90%202.cpp",
-    "path": "QuayLui/DSA02002.java"
+    "path": "QuayLui/DSA02002_DAY_SO_2.java"
   },
   {
     "code": "DSA02003",
     "title": "DI CHUYỂN TRONG MÊ CUNG 1",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02003%20-%20DI%20CHUY%E1%BB%82N%20TRONG%20M%C3%8A%20CUNG%201.cpp",
-    "path": "QuayLui/DSA02003.java"
+    "path": "QuayLui/DSA02003_DI_CHUYEN_TRONG_ME_CUNG_1.java"
   },
   {
     "code": "DSA02004",
     "title": "DI CHUYỂN TRONG MÊ CUNG 2",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02004%20-%20DI%20CHUY%E1%BB%82N%20TRONG%20M%C3%8A%20CUNG%202.cpp",
-    "path": "QuayLui/DSA02004.java"
+    "path": "QuayLui/DSA02004_DI_CHUYEN_TRONG_ME_CUNG_2.java"
   },
   {
     "code": "DSA02005",
     "title": "HOÁN VỊ XÂU KÝ TỰ",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02005%20-%20HO%C3%81N%20V%E1%BB%8A%20X%C3%82U%20K%C3%9D%20T%E1%BB%B0.cpp",
-    "path": "QuayLui/DSA02005.java"
+    "path": "QuayLui/DSA02005_HOAN_VI_XAU_KY_TU.java"
   },
   {
     "code": "DSA02006",
     "title": "DÃY CON TỔNG BẰNG K",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02006%20-%20D%C3%83Y%20CON%20T%E1%BB%94NG%20B%E1%BA%B0NG%20K.cpp",
-    "path": "QuayLui/DSA02006.java"
+    "path": "QuayLui/DSA02006_DAY_CON_TONG_BANG_K.java"
   },
   {
     "code": "DSA02007",
     "title": "ĐỔI CHỖ CÁC CHỮ SỐ",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02007%20-%20%C4%90%E1%BB%94I%20CH%E1%BB%96%20C%C3%81C%20CH%E1%BB%AE%20S%E1%BB%90.cpp",
-    "path": "QuayLui/DSA02007.java"
+    "path": "QuayLui/DSA02007_DOI_CHO_CAC_CHU_SO.java"
   },
   {
     "code": "DSA02008",
     "title": "CHỌN SỐ TỪ MA TRẬN VUÔNG CẤP N",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02008%20-%20CH%E1%BB%8CN%20S%E1%BB%90%20T%E1%BB%AA%20MA%20TR%E1%BA%ACN%20VU%C3%94NG%20C%E1%BA%A4P%20N.cpp",
-    "path": "QuayLui/DSA02008.java"
+    "path": "QuayLui/DSA02008_CHON_SO_TU_MA_TRAN_VUONG_CAP_N.java"
   },
   {
     "code": "DSA02009",
     "title": "CHIA MẢNG",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02009%20-%20CHIA%20M%E1%BA%A2NG.cpp",
-    "path": "QuayLui/DSA02009.java"
+    "path": "QuayLui/DSA02009_CHIA_MANG.java"
   },
   {
     "code": "DSA02010",
     "title": "TỔ HỢP SỐ CÓ TỔNG BẰNG X",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02010%20-%20T%E1%BB%94%20H%E1%BB%A2P%20S%E1%BB%90%20C%C3%93%20T%E1%BB%94NG%20B%E1%BA%B0NG%20X.cpp",
-    "path": "QuayLui/DSA02010.java"
+    "path": "QuayLui/DSA02010_TO_HOP_SO_CO_TONG_BANG_X.java"
   },
   {
     "code": "DSA02032",
     "title": "TỔ HỢP SỐ CÓ TỔNG BẰNG X",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02032%20-%20T%E1%BB%94%20H%E1%BB%A2P%20S%E1%BB%90%20C%C3%93%20T%E1%BB%94NG%20B%E1%BA%B0NG%20X.cpp",
-    "path": "QuayLui/DSA02032.java"
+    "path": "QuayLui/DSA02032_TO_HOP_SO_CO_TONG_BANG_X.java"
   },
   {
     "code": "DSA02011",
     "title": "MÁY ATM",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02011%20-%20M%C3%81Y%20ATM.cpp",
-    "path": "QuayLui/DSA02011.java"
+    "path": "QuayLui/DSA02011_MAY_ATM.java"
   },
   {
     "code": "DSA02012",
     "title": "DI CHUYỂN TRONG MA TRẬN",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02012%20-%20DI%20CHUY%E1%BB%82N%20TRONG%20MA%20TR%E1%BA%ACN.cpp",
-    "path": "QuayLui/DSA02012.java"
+    "path": "QuayLui/DSA02012_DI_CHUYEN_TRONG_MA_TRAN.java"
   },
   {
     "code": "DSA02013",
     "title": "SỐ NGUYÊN TỐ",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02013%20-%20S%E1%BB%90%20NGUY%C3%8AN%20T%E1%BB%90.cpp",
-    "path": "QuayLui/DSA02013.java"
+    "path": "QuayLui/DSA02013_SO_NGUYEN_TO.java"
   },
   {
     "code": "DSA02014",
     "title": "TỪ ĐIỂN",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02014%20-%20T%E1%BB%AA%20%C4%90I%E1%BB%82N.cpp",
-    "path": "QuayLui/DSA02014.java"
+    "path": "QuayLui/DSA02014_TU_DIEN.java"
   },
   {
     "code": "DSA02015",
     "title": "LOẠI BỎ DẤU NGOẶC",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02015%20-%20LO%E1%BA%A0I%20B%E1%BB%8E%20D%E1%BA%A4U%20NGO%E1%BA%B6C.cpp",
-    "path": "QuayLui/DSA02015.java"
+    "path": "QuayLui/DSA02015_LOAI_BO_DAU_NGOAC.java"
   },
   {
     "code": "DSA02016",
     "title": "SẮP XẾP QUÂN HẬU 1",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02016%20-%20S%E1%BA%AEP%20X%E1%BA%BEP%20QU%C3%82N%20H%E1%BA%ACU%201.cpp",
-    "path": "QuayLui/DSA02016.java"
+    "path": "QuayLui/DSA02016_SAP_XEP_QUAN_HAU_1.java"
   },
   {
     "code": "DSA02017",
     "title": "SẮP XẾP QUÂN HẬU 2",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02017%20-%20S%E1%BA%AEP%20X%E1%BA%BEP%20QU%C3%82N%20H%E1%BA%ACU%202.cpp",
-    "path": "QuayLui/DSA02017.java"
+    "path": "QuayLui/DSA02017_SAP_XEP_QUAN_HAU_2.java"
   },
   {
     "code": "DSA02018",
     "title": "BIỂU THỨC TOÁN HỌC",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02018%20-%20BI%E1%BB%82U%20TH%E1%BB%A8C%20TO%C3%81N%20H%E1%BB%8CC.cpp",
-    "path": "QuayLui/DSA02018.java"
+    "path": "QuayLui/DSA02018_BIEU_THUC_TOAN_HOC.java"
   },
   {
     "code": "DSA02019",
     "title": "ĐƯỜNG ĐI DÀI NHẤT",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02019%20-%20%C4%90%C6%AF%E1%BB%9CNG%20%C4%90I%20D%C3%80I%20NH%E1%BA%A4T.cpp",
-    "path": "QuayLui/DSA02019.java"
+    "path": "QuayLui/DSA02019_DUONG_DI_DAI_NHAT.java"
   },
   {
     "code": "DSA02020",
     "title": "SỐ NHỎ NHẤT CÓ N ƯỚC SỐ",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02020%20-%20S%E1%BB%90%20NH%E1%BB%8E%20NH%E1%BA%A4T%20C%C3%93%20N%20%C6%AF%E1%BB%9AC%20S%E1%BB%90.cpp",
-    "path": "QuayLui/DSA02020.java"
+    "path": "QuayLui/DSA02020_SO_NHO_NHAT_CO_N_UOC_SO.java"
   },
   {
     "code": "DSA02021",
     "title": "KÝ TỰ ĐẶC BIỆT",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02021%20-%20K%C3%9D%20T%E1%BB%B0%20%C4%90%E1%BA%B6C%20BI%E1%BB%86T.cpp",
-    "path": "QuayLui/DSA02021.java"
+    "path": "QuayLui/DSA02021_KY_TU_DAC_BIET.java"
   },
   {
     "code": "DSA02022",
     "title": "NGÀY ĐẶC BIỆT",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02022%20-%20NG%C3%80Y%20%C4%90%E1%BA%B6C%20BI%E1%BB%86T.cpp",
-    "path": "QuayLui/DSA02022.java"
+    "path": "QuayLui/DSA02022_NGAY_DAC_BIET.java"
   },
   {
     "code": "DSA02023",
     "title": "ĐẶT TÊN",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02023%20-%20%C4%90%E1%BA%B6T%20T%C3%8AN.cpp",
-    "path": "QuayLui/DSA02023.java"
+    "path": "QuayLui/DSA02023_DAT_TEN.java"
   },
   {
     "code": "DSA02024",
     "title": "DÃY CON TĂNG DẦN",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02024%20-%20D%C3%83Y%20CON%20T%C4%82NG%20D%E1%BA%A6N.cpp",
-    "path": "QuayLui/DSA02024.java"
+    "path": "QuayLui/DSA02024_DAY_CON_TANG_DAN.java"
   },
   {
     "code": "DSA02025",
     "title": "KÝ TỰ LẶP",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02025%20-%20K%C3%9D%20T%E1%BB%B0%20L%E1%BA%B6P.cpp",
-    "path": "QuayLui/DSA02025.java"
+    "path": "QuayLui/DSA02025_KY_TU_LAP.java"
   },
   {
     "code": "DSA02026",
     "title": "PHÉP TOÁN CƠ BẢN",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02026%20-%20PH%C3%89P%20TO%C3%81N%20C%C6%A0%20B%E1%BA%A2N.cpp",
-    "path": "QuayLui/DSA02026.java"
+    "path": "QuayLui/DSA02026_PHEP_TOAN_CO_BAN.java"
   },
   {
     "code": "DSA02027",
     "title": "NGƯỜI DU LỊCH",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02027%20-%20NG%C6%AF%E1%BB%9CI%20DU%20L%E1%BB%8ACH.cpp",
-    "path": "QuayLui/DSA02027.java"
+    "path": "QuayLui/DSA02027_NGUOI_DU_LICH.java"
   },
   {
     "code": "DSA02028",
     "title": "CHIA ĐỀU",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02028%20-%20CHIA%20%C4%90%E1%BB%80U.cpp",
-    "path": "QuayLui/DSA02028.java"
+    "path": "QuayLui/DSA02028_CHIA_DEU.java"
   },
   {
     "code": "DSA02029",
     "title": "THÁP HÀ NỘI",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02029%20-%20TH%C3%81P%20H%C3%80%20N%E1%BB%98I.cpp",
-    "path": "QuayLui/DSA02029.java"
+    "path": "QuayLui/DSA02029_THAP_HA_NOI.java"
   },
   {
     "code": "DSA02030",
     "title": "LIỆT KÊ XÂU KÝ TỰ",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02030%20-%20LI%E1%BB%86T%20K%C3%8A%20X%C3%82U%20K%C3%9D%20T%E1%BB%B0.cpp",
-    "path": "QuayLui/DSA02030.java"
+    "path": "QuayLui/DSA02030_LIET_KE_XAU_KY_TU.java"
   },
   {
     "code": "DSA02031",
     "title": "GHÉP CHỮ CÁI",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02031%20-%20GH%C3%89P%20CH%E1%BB%AE%20C%C3%81I.cpp",
-    "path": "QuayLui/DSA02031.java"
+    "path": "QuayLui/DSA02031_GHEP_CHU_CAI.java"
   },
   {
     "code": "DSA02033",
     "title": "SỐ XA CÁCH",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02033%20-%20S%E1%BB%90%20XA%20C%C3%81CH.cpp",
-    "path": "QuayLui/DSA02033.java"
+    "path": "QuayLui/DSA02033_SO_XA_CACH.java"
   },
   {
     "code": "DSA02034",
     "title": "TRÒ CHƠI VỚI CÁC CON SỐ",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02034%20-%20TR%C3%92%20CH%C6%A0I%20V%E1%BB%9AI%20C%C3%81C%20CON%20S%E1%BB%90.cpp",
-    "path": "QuayLui/DSA02034.java"
+    "path": "QuayLui/DSA02034_TRO_CHOI_VOI_CAC_CON_SO.java"
   },
   {
     "code": "DSA02035",
     "title": "HOÁN VỊ CÁC CHỮ SỐ",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02035%20-%20HO%C3%81N%20V%E1%BB%8A%20C%C3%81C%20CH%E1%BB%AE%20S%E1%BB%90.cpp",
-    "path": "QuayLui/DSA02035.java"
+    "path": "QuayLui/DSA02035_HOAN_VI_CAC_CHU_SO.java"
   },
   {
     "code": "DSA02036",
     "title": "DÃY CON CÓ TỔNG LẺ",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02036%20-%20D%C3%83Y%20CON%20C%C3%93%20T%E1%BB%94NG%20L%E1%BA%BA.cpp",
-    "path": "QuayLui/DSA02036.java"
+    "path": "QuayLui/DSA02036_DAY_CON_CO_TONG_LE.java"
   },
   {
     "code": "DSA02037",
     "title": "DÃY CON CÓ TỔNG NGUYÊN TỐ",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02037%20-%20D%C3%83Y%20CON%20C%C3%93%20T%E1%BB%94NG%20NGUY%C3%8AN%20T%E1%BB%90.cpp",
-    "path": "QuayLui/DSA02037.java"
+    "path": "QuayLui/DSA02037_DAY_CON_CO_TONG_NGUYEN_TO.java"
   },
   {
     "code": "DSA02038",
     "title": "DÃY CON CÓ K PHẦN TỬ TĂNG DẦN",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02038%20-%20D%C3%83Y%20CON%20C%C3%93%20K%20PH%E1%BA%A6N%20T%E1%BB%AC%20T%C4%82NG%20D%E1%BA%A6N.cpp",
-    "path": "QuayLui/DSA02038.java"
+    "path": "QuayLui/DSA02038_DAY_CON_CO_K_PHAN_TU_TANG_DAN.java"
   },
   {
     "code": "DSA02039",
     "title": "PHÂN TÍCH SỐ 2",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02039%20-%20PH%C3%82N%20T%C3%8DCH%20S%E1%BB%90%202.cpp",
-    "path": "QuayLui/DSA02039.java"
+    "path": "QuayLui/DSA02039_PHAN_TICH_SO_2.java"
   },
   {
     "code": "DSA02041",
     "title": "BIẾN ĐỔI VỀ 1",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02041%20-%20BI%E1%BA%BEN%20%C4%90%E1%BB%94I%20V%E1%BB%80%201.cpp",
-    "path": "QuayLui/DSA02041.java"
+    "path": "QuayLui/DSA02041_BIEN_DOI_VE_1.java"
   },
   {
     "code": "DSA02045",
     "title": "TẬP CON CỦA XÂU KÝ TỰ",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA02045%20-%20T%E1%BA%ACP%20CON%20C%E1%BB%A6A%20X%C3%82U%20K%C3%9D%20T%E1%BB%B0.cpp",
-    "path": "QuayLui/DSA02045.java"
+    "path": "QuayLui/DSA02045_TAP_CON_CUA_XAU_KY_TU.java"
   },
   {
     "code": "CTDL_002",
     "title": "Tổng dãy con = K",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/CTDL_002%20-%20T%E1%BB%95ng%20d%C3%A3y%20con%20%3D%20K.cpp",
-    "path": "QuayLui/CTDL_002.java"
+    "path": "QuayLui/CTDL_002_TONG_DAY_CON_K.java"
   },
   {
     "code": "CTDL_004",
     "title": "DÃY CON TĂNG DẦN BẬC K",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/CTDL_004%20-%20D%C3%83Y%20CON%20T%C4%82NG%20D%E1%BA%A6N%20B%E1%BA%ACC%20K.cpp",
-    "path": "QuayLui/CTDL_004.java"
+    "path": "QuayLui/CTDL_004_DAY_CON_TANG_DAN_BAC_K.java"
   },
   {
     "code": "DSA07001",
     "title": "NGĂN XẾP 1",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07001%20-%20NG%C4%82N%20X%E1%BA%BEP%201.cpp",
-    "path": "Stack/DSA07001.java"
+    "path": "Stack/DSA07001_NGAN_XEP_1.java"
   },
   {
     "code": "DSA07002",
     "title": "NGĂN XẾP 2",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07002%20-%20NG%C4%82N%20X%E1%BA%BEP%202.cpp",
-    "path": "Stack/DSA07002.java"
+    "path": "Stack/DSA07002_NGAN_XEP_2.java"
   },
   {
     "code": "DSA07003",
     "title": "KIỂM TRA BIỂU THỨC SỐ HỌC",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07003%20-%20KI%E1%BB%82M%20TRA%20BI%E1%BB%82U%20TH%E1%BB%A8C%20S%E1%BB%90%20H%E1%BB%8CC.cpp",
-    "path": "Stack/DSA07003.java"
+    "path": "Stack/DSA07003_KIEM_TRA_BIEU_THUC_SO_HOC.java"
   },
   {
     "code": "DSA07004",
     "title": "ĐẾM SỐ DẤU NGOẶC ĐỔI CHIỀU",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07004%20-%20%C4%90%E1%BA%BEM%20S%E1%BB%90%20D%E1%BA%A4U%20NGO%E1%BA%B6C%20%C4%90%E1%BB%94I%20CHI%E1%BB%80U.cpp",
-    "path": "Stack/DSA07004.java"
+    "path": "Stack/DSA07004_DEM_SO_DAU_NGOAC_DOI_CHIEU.java"
   },
   {
     "code": "DSA07005",
     "title": "BIỂU THỨC TƯƠNG ĐƯƠNG",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07005%20-%20BI%E1%BB%82U%20TH%E1%BB%A8C%20T%C6%AF%C6%A0NG%20%C4%90%C6%AF%C6%A0NG.cpp",
-    "path": "Stack/DSA07005.java"
+    "path": "Stack/DSA07005_BIEU_THUC_TUONG_DUONG.java"
   },
   {
     "code": "DSA07006",
     "title": "XÓA DẤU NGOẶC",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07006%20-%20X%C3%93A%20D%E1%BA%A4U%20NGO%E1%BA%B6C.cpp",
-    "path": "Stack/DSA07006.java"
+    "path": "Stack/DSA07006_XOA_DAU_NGOAC.java"
   },
   {
     "code": "DSA07007",
     "title": "SO SÁNH BIỂU THỨC",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07007%20-%20SO%20S%C3%81NH%20BI%E1%BB%82U%20TH%E1%BB%A8C.cpp",
-    "path": "Stack/DSA07007.java"
+    "path": "Stack/DSA07007_SO_SANH_BIEU_THUC.java"
   },
   {
     "code": "DSA07008",
     "title": "BIẾN ĐỔI TRUNG TỐ - HẬU TỐ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07008%20-%20BI%E1%BA%BEN%20%C4%90%E1%BB%94I%20TRUNG%20T%E1%BB%90%20-%20H%E1%BA%ACU%20T%E1%BB%90.cpp",
-    "path": "Stack/DSA07008.java"
+    "path": "Stack/DSA07008_BIEN_DOI_TRUNG_TO_HAU_TO.java"
   },
   {
     "code": "DSA07009",
     "title": "BIẾN ĐỔI TIỀN TỐ - TRUNG TỐ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07009%20-%20BI%E1%BA%BEN%20%C4%90%E1%BB%94I%20TI%E1%BB%80N%20T%E1%BB%90%20-%20TRUNG%20T%E1%BB%90.cpp",
-    "path": "Stack/DSA07009.java"
+    "path": "Stack/DSA07009_BIEN_DOI_TIEN_TO_TRUNG_TO.java"
   },
   {
     "code": "DSA07010",
     "title": "BIẾN ĐỐI TIỀN TỐ - HẬU TỐ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07010%20-%20BI%E1%BA%BEN%20%C4%90%E1%BB%90I%20TI%E1%BB%80N%20T%E1%BB%90%20-%20H%E1%BA%ACU%20T%E1%BB%90.cpp",
-    "path": "Stack/DSA07010.java"
+    "path": "Stack/DSA07010_BIEN_DOI_TIEN_TO_HAU_TO.java"
   },
   {
     "code": "DSA07011",
     "title": "BIẾN ĐỔI HẬU TỐ - TIỀN TỐ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07011%20-%20BI%E1%BA%BEN%20%C4%90%E1%BB%94I%20H%E1%BA%ACU%20T%E1%BB%90%20-%20TI%E1%BB%80N%20T%E1%BB%90.cpp",
-    "path": "Stack/DSA07011.java"
+    "path": "Stack/DSA07011_BIEN_DOI_HAU_TO_TIEN_TO.java"
   },
   {
     "code": "DSA07012",
     "title": "BIẾN ĐỔI HẬU TỐ - TRUNG TỐ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07012%20-%20BI%E1%BA%BEN%20%C4%90%E1%BB%94I%20H%E1%BA%ACU%20T%E1%BB%90%20-%20TRUNG%20T%E1%BB%90.cpp",
-    "path": "Stack/DSA07012.java"
+    "path": "Stack/DSA07012_BIEN_DOI_HAU_TO_TRUNG_TO.java"
   },
   {
     "code": "DSA07013",
     "title": "TÍNH GIÁ TRỊ BIỂU THỨC HẬU TỐ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07013%20-%20T%C3%8DNH%20GI%C3%81%20TR%E1%BB%8A%20BI%E1%BB%82U%20TH%E1%BB%A8C%20H%E1%BA%ACU%20T%E1%BB%90.cpp",
-    "path": "Stack/DSA07013.java"
+    "path": "Stack/DSA07013_TINH_GIA_TRI_BIEU_THUC_HAU_TO.java"
   },
   {
     "code": "DSA07014",
     "title": "TÍNH GIÁ TRỊ BIỂU THỨC TIỀN TỐ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07014%20-%20T%C3%8DNH%20GI%C3%81%20TR%E1%BB%8A%20BI%E1%BB%82U%20TH%E1%BB%A8C%20TI%E1%BB%80N%20T%E1%BB%90.cpp",
-    "path": "Stack/DSA07014.java"
+    "path": "Stack/DSA07014_TINH_GIA_TRI_BIEU_THUC_TIEN_TO.java"
   },
   {
     "code": "DSA07015",
     "title": "TÍNH TOÁN GIÁ TRỊ BIỂU THỨC TRUNG TỐ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07015%20-%20T%C3%8DNH%20TO%C3%81N%20GI%C3%81%20TR%E1%BB%8A%20BI%E1%BB%82U%20TH%E1%BB%A8C%20TRUNG%20T%E1%BB%90.cpp",
-    "path": "Stack/DSA07015.java"
+    "path": "Stack/DSA07015_TINH_TOAN_GIA_TRI_BIEU_THUC_TRUNG_TO.java"
   },
   {
     "code": "DSA07016",
     "title": "BIỂU THỨC TĂNG GIẢM",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07016%20-%20BI%E1%BB%82U%20TH%E1%BB%A8C%20T%C4%82NG%20GI%E1%BA%A2M.cpp",
-    "path": "Stack/DSA07016.java"
+    "path": "Stack/DSA07016_BIEU_THUC_TANG_GIAM.java"
   },
   {
     "code": "DSA07017",
     "title": "PHẦN TỬ BÊN PHẢI NHỎ HƠN",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07017%20-%20PH%E1%BA%A6N%20T%E1%BB%AC%20B%C3%8AN%20PH%E1%BA%A2I%20NH%E1%BB%8E%20H%C6%A0N.cpp",
-    "path": "Stack/DSA07017.java"
+    "path": "Stack/DSA07017_PHAN_TU_BEN_PHAI_NHO_HON.java"
   },
   {
     "code": "DSA07018",
     "title": "TỔNG ĐA THỨC",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07018%20-%20T%E1%BB%94NG%20%C4%90A%20TH%E1%BB%A8C.cpp",
-    "path": "Stack/DSA07018.java"
+    "path": "Stack/DSA07018_TONG_DA_THUC.java"
   },
   {
     "code": "DSA07019",
     "title": "HÌNH CHỮ NHẬT LỚN NHẤT",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07019%20-%20H%C3%8CNH%20CH%E1%BB%AE%20NH%E1%BA%ACT%20L%E1%BB%9AN%20NH%E1%BA%A4T.cpp",
-    "path": "Stack/DSA07019.java"
+    "path": "Stack/DSA07019_HINH_CHU_NHAT_LON_NHAT.java"
   },
   {
     "code": "DSA07021",
     "title": "DÃY NGOẶC ĐÚNG DÀI NHẤT",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07021%20-%20D%C3%83Y%20NGO%E1%BA%B6C%20%C4%90%C3%9ANG%20D%C3%80I%20NH%E1%BA%A4T.cpp",
-    "path": "Stack/DSA07021.java"
+    "path": "Stack/DSA07021_DAY_NGOAC_DUNG_DAI_NHAT.java"
   },
   {
     "code": "DSA07022",
     "title": "PHẦN TỬ CÓ SỐ LẦN XUẤT HIỆN NHIỀU HƠN BÊN PHẢI",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07022%20-%20PH%E1%BA%A6N%20T%E1%BB%AC%20C%C3%93%20S%E1%BB%90%20L%E1%BA%A6N%20XU%E1%BA%A4T%20HI%E1%BB%86N%20NHI%E1%BB%80U%20H%C6%A0N%20B%C3%8AN%20PH%E1%BA%A2I.cpp",
-    "path": "Stack/DSA07022.java"
+    "path": "Stack/DSA07022_PHAN_TU_CO_SO_LAN_XUAT_HIEN_NHIEU_HON_BEN_PHAI.java"
   },
   {
     "code": "DSA07023",
     "title": "ĐẢO TỪ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07023%20-%20%C4%90%E1%BA%A2O%20T%E1%BB%AA.cpp",
-    "path": "Stack/DSA07023.java"
+    "path": "Stack/DSA07023_DAO_TU.java"
   },
   {
     "code": "DSA07024",
     "title": "GHÉP VÁN GỖ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07024%20-%20GH%C3%89P%20V%C3%81N%20G%E1%BB%96.cpp",
-    "path": "Stack/DSA07024.java"
+    "path": "Stack/DSA07024_GHEP_VAN_GO.java"
   },
   {
     "code": "DSA07027",
     "title": "PHẦN TỬ BÊN PHẢI ĐẦU TIÊN LỚN HƠN",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07027%20-%20PH%E1%BA%A6N%20T%E1%BB%AC%20B%C3%8AN%20PH%E1%BA%A2I%20%C4%90%E1%BA%A6U%20TI%C3%8AN%20L%E1%BB%9AN%20H%C6%A0N.cpp",
-    "path": "Stack/DSA07027.java"
+    "path": "Stack/DSA07027_PHAN_TU_BEN_PHAI_DAU_TIEN_LON_HON.java"
   },
   {
     "code": "DSA07028",
     "title": "NHỊP CHỨNG KHOÁN",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07028%20-%20NH%E1%BB%8AP%20CH%E1%BB%A8NG%20KHO%C3%81N.cpp",
-    "path": "Stack/DSA07028.java"
+    "path": "Stack/DSA07028_NHIP_CHUNG_KHOAN.java"
   },
   {
     "code": "DSA07029",
     "title": "GIẢI MÃ XÂU KÝ TỰ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07029%20-%20GI%E1%BA%A2I%20M%C3%83%20X%C3%82U%20K%C3%9D%20T%E1%BB%B0.cpp",
-    "path": "Stack/DSA07029.java"
+    "path": "Stack/DSA07029_GIAI_MA_XAU_KY_TU.java"
   },
   {
     "code": "DSA07030",
     "title": "HÌNH CHỮ NHẬT 0-1",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07030%20-%20H%C3%8CNH%20CH%E1%BB%AE%20NH%E1%BA%ACT%200-1.cpp",
-    "path": "Stack/DSA07030.java"
+    "path": "Stack/DSA07030_HINH_CHU_NHAT_0_1.java"
   },
   {
     "code": "DSA07041",
     "title": "BIỂU THỨC ĐÚNG DÀI NHẤT",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07041%20-%20BI%E1%BB%82U%20TH%E1%BB%A8C%20%C4%90%C3%9ANG%20D%C3%80I%20NH%E1%BA%A4T.cpp",
-    "path": "Stack/DSA07041.java"
+    "path": "Stack/DSA07041_BIEU_THUC_DUNG_DAI_NHAT.java"
   },
   {
     "code": "DSA07045",
     "title": "GÕ BÀN PHÍM",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07045%20-%20G%C3%95%20B%C3%80N%20PH%C3%8DM.cpp",
-    "path": "Stack/DSA07045.java"
+    "path": "Stack/DSA07045_GO_BAN_PHIM.java"
   },
   {
     "code": "DSA07110",
     "title": "KIỂM TRA DÃY NGOẶC ĐÚNG",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/DSA07110%20-%20KI%E1%BB%82M%20TRA%20D%C3%83Y%20NGO%E1%BA%B6C%20%C4%90%C3%9ANG.cpp",
-    "path": "Stack/DSA07110.java"
+    "path": "Stack/DSA07110_KIEM_TRA_DAY_NGOAC_DUNG.java"
   },
   {
     "code": "TH_ChenhLechNhoNhat",
     "title": "CHÊNH LỆCH NHỎ NHẤT",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/CH%C3%8ANH%20L%E1%BB%86CH%20NH%E1%BB%8E%20NH%E1%BA%A4T.cpp",
-    "path": "QuayLui/TH_ChenhLechNhoNhat.java"
+    "path": "QuayLui/TH_CHENH_LECH_NHO_NHAT.java"
   },
   {
     "code": "TH_DayConTongBangS",
     "title": "DÃY CON CÓ TỔNG BẰNG S",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/D%C3%83Y%20CON%20C%C3%93%20T%E1%BB%94NG%20B%E1%BA%B0NG%20S.cpp",
-    "path": "QuayLui/TH_DayConTongBangS.java"
+    "path": "QuayLui/TH_DAY_CON_CO_TONG_BANG_S.java"
   },
   {
     "code": "TH_DayConTangDan",
     "title": "DÃY CON TĂNG DẦN",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/D%C3%83Y%20CON%20T%C4%82NG%20D%E1%BA%A6N.cpp",
-    "path": "QuayLui/TH_DayConTangDan.java"
+    "path": "QuayLui/TH_DAY_CON_TANG_DAN.java"
   },
   {
     "code": "TH_TongCacSoTuNhien",
     "title": "TỔNG CÁC SỐ TỰ NHIÊN",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/T%E1%BB%94NG%20C%C3%81C%20S%E1%BB%90%20T%E1%BB%B0%20NHI%C3%8AN.cpp",
-    "path": "QuayLui/TH_TongCacSoTuNhien.java"
+    "path": "QuayLui/TH_TONG_CAC_SO_TU_NHIEN.java"
   },
   {
     "code": "TH_DoanLienTiep",
     "title": "ĐOẠN LIÊN TIẾP",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/%C4%90O%E1%BA%A0N%20LI%C3%8AN%20TI%E1%BA%BEP.cpp",
-    "path": "Stack/TH_DoanLienTiep.java"
+    "path": "Stack/TH_DOAN_LIEN_TIEP.java"
   },
   {
     "code": "TH_MinVaMax",
     "title": "MIN VÀ MAX",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/MIN%20V%C3%80%20MAX.cpp",
-    "path": "Stack/TH_MinVaMax.java"
+    "path": "Stack/TH_MIN_VA_MAX.java"
   },
   {
     "code": "TH_MeCung",
     "title": "DI CHUYỂN TRONG MÊ CUNG",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/DI%20CHUY%E1%BB%82N%20TRONG%20M%C3%8A%20CUNG.cpp",
-    "path": "QuayLui/TH_MeCung.java"
+    "path": "QuayLui/TH_DI_CHUYEN_TRONG_ME_CUNG.java"
   },
   {
     "code": "TH_QuanHau",
     "title": "SẮP XẾP QUÂN HẬU",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/S%E1%BA%AEP%20X%E1%BA%BEP%20QU%C3%82N%20H%E1%BA%ACU.cpp",
-    "path": "QuayLui/TH_QuanHau.java"
+    "path": "QuayLui/TH_SAP_XEP_QUAN_HAU.java"
   },
   {
     "code": "TH_NguoiDuLich",
     "title": "NGƯỜI DU LỊCH",
     "group": "QuayLui",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/NG%C6%AF%E1%BB%9CI%20DU%20L%E1%BB%8ACH.cpp",
-    "path": "QuayLui/TH_NguoiDuLich.java"
+    "path": "QuayLui/TH_NGUOI_DU_LICH.java"
   },
   {
     "code": "TH_HoanViNguoc",
     "title": "HOÁN VỊ NGƯỢC",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/HO%C3%81N%20V%E1%BB%8A%20NG%C6%AF%E1%BB%A2C.cpp",
-    "path": "Sinh/TH_HoanViNguoc.java"
+    "path": "Sinh/TH_HOAN_VI_NGUOC.java"
   },
   {
     "code": "TH_XauAB",
     "title": "XÂU AB",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/X%C3%82U%20AB.cpp",
-    "path": "Sinh/TH_XauAB.java"
+    "path": "Sinh/TH_XAU_AB.java"
   },
   {
     "code": "TH_ToHopNguoc",
     "title": "TỔ HỢP “NGƯỢC”",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/T%E1%BB%94%20H%E1%BB%A2P%20%E2%80%9CNG%C6%AF%E1%BB%A2C%E2%80%9D.cpp",
-    "path": "Sinh/TH_ToHopNguoc.java"
+    "path": "Sinh/TH_TO_HOP_NGUOC.java"
   },
   {
     "code": "TH_MaSo",
     "title": "MÃ SỐ",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/M%C3%83%20S%E1%BB%90.cpp",
-    "path": "Sinh/TH_MaSo.java"
+    "path": "Sinh/TH_MA_SO.java"
   },
   {
     "code": "TH_ChuSoNguyenTo",
     "title": "CHỮ SỐ NGUYÊN TỐ",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/CH%E1%BB%AE%20S%E1%BB%90%20NGUY%C3%8AN%20T%E1%BB%90.cpp",
-    "path": "Sinh/TH_ChuSoNguyenTo.java"
+    "path": "Sinh/TH_CHU_SO_NGUYEN_TO.java"
   },
   {
     "code": "TH_CaroNgang",
     "title": "TRÒ CHƠI CARO “NGANG”",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/TR%C3%92%20CH%C6%A0I%20CARO%20%E2%80%9CNGANG%E2%80%9D.cpp",
-    "path": "Sinh/TH_CaroNgang.java"
+    "path": "Sinh/TH_TRO_CHOI_CARO_NGANG.java"
   },
   {
     "code": "TH_So2UuThe",
     "title": "SỐ 2 ƯU THẾ",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/S%E1%BB%90%202%20%C6%AFU%20TH%E1%BA%BE.cpp",
-    "path": "Sinh/TH_So2UuThe.java"
+    "path": "Sinh/TH_SO_2_UU_THE.java"
   },
   {
     "code": "TH_LocPhatDoiXung",
     "title": "SỐ LỘC PHÁT ĐỐI XỨNG CHẴN",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/S%E1%BB%90%20L%E1%BB%98C%20PH%C3%81T%20%C4%90%E1%BB%90I%20X%E1%BB%A8NG%20CH%E1%BA%B4N.cpp",
-    "path": "Sinh/TH_LocPhatDoiXung.java"
+    "path": "Sinh/TH_SO_LOC_PHAT_DOI_XUNG_CHAN.java"
   },
   {
     "code": "TH_SoNguyenThuy",
     "title": "SỐ NGUYÊN THỦY",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/S%E1%BB%90%20NGUY%C3%8AN%20TH%E1%BB%A6Y.cpp",
-    "path": "Sinh/TH_SoNguyenThuy.java"
+    "path": "Sinh/TH_SO_NGUYEN_THUY.java"
   },
   {
     "code": "TH_SoLocPhat",
     "title": "SỐ LỘC PHÁT",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/S%E1%BB%90%20L%E1%BB%98C%20PH%C3%81T.cpp",
-    "path": "Sinh/TH_SoLocPhat.java"
+    "path": "Sinh/TH_SO_LOC_PHAT.java"
   },
   {
     "code": "TH_NhiPhanDoiXungChan",
     "title": "XÂU NHỊ PHÂN ĐỐI XỨNG ĐỘ DÀI CHẴN",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/X%C3%82U%20NH%E1%BB%8A%20PH%C3%82N%20%C4%90%E1%BB%90I%20X%E1%BB%A8NG%20%C4%90%E1%BB%98%20D%C3%80I%20CH%E1%BA%B4N.cpp",
-    "path": "Sinh/TH_NhiPhanDoiXungChan.java"
+    "path": "Sinh/TH_XAU_NHI_PHAN_DOI_XUNG_DO_DAI_CHAN.java"
   },
   {
     "code": "TH_SoMayManTiepTheo",
     "title": "SỐ MAY MẮN TIẾP THEO",
     "group": "Sinh",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/S%E1%BB%90%20MAY%20M%E1%BA%AEN%20TI%E1%BA%BEP%20THEO.cpp",
-    "path": "Sinh/TH_SoMayManTiepTheo.java"
+    "path": "Sinh/TH_SO_MAY_MAN_TIEP_THEO.java"
   },
   {
     "code": "TH_BieuThucDung",
     "title": "BIỂU THỨC ĐÚNG",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/BI%E1%BB%82U%20TH%E1%BB%A8C%20%C4%90%C3%9ANG.cpp",
-    "path": "Stack/TH_BieuThucDung.java"
+    "path": "Stack/TH_BIEU_THUC_DUNG.java"
   },
   {
     "code": "TH_CauDungQuyTac",
     "title": "KIỂM TRA CÂU VIẾT ĐÚNG QUY TẮC",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/KI%E1%BB%82M%20TRA%20C%C3%82U%20VI%E1%BA%BET%20%C4%90%C3%9ANG%20QUY%20T%E1%BA%AEC.cpp",
-    "path": "Stack/TH_CauDungQuyTac.java"
+    "path": "Stack/TH_KIEM_TRA_CAU_VIET_DUNG_QUY_TAC.java"
   },
   {
     "code": "TH_DanhSoCapNgoac",
     "title": "ĐÁNH SỐ THỨ TỰ CẶP DẤU NGOẶC",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/%C4%90%C3%81NH%20S%E1%BB%90%20TH%E1%BB%A8%20T%E1%BB%B0%20C%E1%BA%B6P%20D%E1%BA%A4U%20NGO%E1%BA%B6C.cpp",
-    "path": "Stack/TH_DanhSoCapNgoac.java"
+    "path": "Stack/TH_DANH_SO_THU_TU_CAP_DAU_NGOAC.java"
   },
   {
     "code": "TH_NgoacVuongLonNhat",
     "title": "SỐ LƯỢNG DẤU NGOẶC VUÔNG LỚN NHẤT",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/S%E1%BB%90%20L%C6%AF%E1%BB%A2NG%20D%E1%BA%A4U%20NGO%E1%BA%B6C%20VU%C3%94NG%20L%E1%BB%9AN%20NH%E1%BA%A4T.cpp",
-    "path": "Stack/TH_NgoacVuongLonNhat.java"
+    "path": "Stack/TH_SO_LUONG_DAU_NGOAC_VUONG_LON_NHAT.java"
   },
   {
     "code": "TH_HinhChuNhatDonSac",
     "title": "HÌNH CHỮ NHẬT ĐƠN SẮC",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/H%C3%8CNH%20CH%E1%BB%AE%20NH%E1%BA%ACT%20%C4%90%C6%A0N%20S%E1%BA%AEC.cpp",
-    "path": "Stack/TH_HinhChuNhatDonSac.java"
+    "path": "Stack/TH_HINH_CHU_NHAT_DON_SAC.java"
   },
   {
     "code": "TH_DaoTu",
     "title": "ĐẢO TỪ",
     "group": "Stack",
     "source": "https://github.com/NgTienHungg/PTIT-Source/blob/c7b6c744247005b98558279dd1889e4390b2188f/CodePTIT%20-%20DSA/Th%E1%BB%B1c%20H%C3%A0nh/%C4%90%E1%BA%A2O%20T%E1%BB%AA.cpp",
-    "path": "Stack/TH_DaoTu.java"
+    "path": "Stack/TH_DAO_TU.java"
   }
 ]

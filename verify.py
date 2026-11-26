@@ -8,6 +8,7 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
+CLASS_NAMES = {e['code']: Path(e['path']).stem for e in json.loads((ROOT / 'catalog.json').read_text())}
 CASES = {}
 
 def case(code, data, expected):
@@ -147,7 +148,7 @@ case('TH_DaoTu', '1\nABC DEF\n', 'CBA FED')
 
 
 def verify(build, code, data, expected):
-    result = subprocess.run(['java', '-cp', str(build), code], input=data, text=True,
+    result = subprocess.run(['java', '-cp', str(build), CLASS_NAMES[code]], input=data, text=True,
                             capture_output=True, timeout=15)
     if result.returncode or result.stdout.split() != str(expected).split():
         raise AssertionError(f'{code}\nINPUT: {data!r}\nEXPECTED: {expected!r}\nACTUAL: {result.stdout!r}\n{result.stderr}')
